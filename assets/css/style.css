@@ -13,10 +13,20 @@
     align-items: center;
     padding: 20px 0;
 }
-.header .inner1 .content p{
+.header .inner1 .bar{
+    display: none;
+}
+.header .inner1 .bar a i{
+   font-size: clamp(1rem, 8vh, 2rem);
+   color: var(--cl1);
+}
+.header .inner1 .content > p{
     font-family: var(--font-family-heading);
     font-weight: 700;
-    font-size: clamp(1rem, 4vh, 3rem);
+    font-size: clamp(1rem, 8vh, 2rem);
+}
+.header .inner1 .list-item{
+    padding-left: 100px;
 }
 .header .inner1 .list-item ul{
     list-style: none;
@@ -33,7 +43,7 @@
     text-decoration: none;
     color: azure;
     font-weight: 600;
-    font-size: clamp(0.6rem, 2vh, 0.9rem);
+    font-size: clamp(0.8rem, 2vh, 1.5rem);
 }
 .header .inner1 .list-icon{
    
@@ -43,7 +53,6 @@
 .header .inner1 .list-icon ul{
     list-style: none;
     display: flex;
-    
     padding: 0;
     margin: 0;
 }
@@ -60,11 +69,62 @@
 }
 .button{
     text-decoration: none;
-    color: var(--cl3);
+    color: var(--cl1);
     background-color: var(--cl2);
     padding: 10px 20px;
     border-radius: 20px;
     font-weight: 600;
     font-size: clamp(0.8rem, 2vh, 1.2rem);
     margin-left: 20px;
+}
+.button:hover{
+    background-color: var(--cl1);
+    color: var(--cl3);
+    transition: 0.3s ease-in-out;
+}
+.header .inner2 {
+    padding: 100px 0px;
+    width: 50%;
+}
+.header .inner2 h1{
+    font-size: clamp(1.2rem, 12vh, 3.2rem);
+}
+.header .inner2 p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: clamp(0.8rem, 2vh, 1.2rem);
+}
+.header .inner2 a{
+    margin-left: 0;
+}
+
+@media (max-width: 1200px) {
+    .container{
+        max-width: 940px;
+    }
+}
+@media (max-width: 992px) {
+    .container{
+        max-width: 720px;
+    }
+    .header .inner1 .list-item{
+        display: none;
+    }
+    .header .inner1 .list-icon{
+        display: none;
+    }
+    .header .inner1 .bar{
+        display: flex;
+    }
+    .header .inner2 h1{
+        font-size: clamp(1.5rem, 14vh, 3rem);
+    }
+}
+@media (max-width: 765px) {
+    .container{
+        max-width: 500px;
+    }
+    .header .inner2{
+        width: 100%;
+    }
 }
