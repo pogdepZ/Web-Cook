@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root{
+    --font-family-base: 'Open Sans', sans-serif;
+    --font-family-heading: 'Dancing Script', cursive;
+    --cl1: #FFFFFF;
+    --cl2: #E69C00;
+    --cl3:#222831;
+}
+body{   
+    font-family: var(--font-family-base);
+    font-optical-sizing: auto;
+    margin: 0;
+    padding: 0;
+    color: var(--cl1);
+    font-style: normal;
+}
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: var(--font-family-heading);
+    margin: 0;
+    padding: 0;
+}
+p{
+    margin: 0;
+    padding: 0;
+}

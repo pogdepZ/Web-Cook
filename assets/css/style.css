@@ -1,0 +1,70 @@
+.header{
+    background-image: url(../images/hero-bg.jpg);
+    height: 100vh;
+    width: auto ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header .inner1{
+   color: azure;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.header .inner1 .content p{
+    font-family: var(--font-family-heading);
+    font-weight: 700;
+    font-size: clamp(1rem, 4vh, 3rem);
+}
+.header .inner1 .list-item ul{
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+.header .inner1  .list-item ul li {
+    text-decoration: none;
+    color: azure;  
+    margin-right: 2rem;  
+}
+.header .inner1 .list-item ul li a{
+    text-decoration: none;
+    color: azure;
+    font-weight: 600;
+    font-size: clamp(0.6rem, 2vh, 0.9rem);
+}
+.header .inner1 .list-icon{
+   
+    display: flex;
+    align-items: center;
+}
+.header .inner1 .list-icon ul{
+    list-style: none;
+    display: flex;
+    
+    padding: 0;
+    margin: 0;
+}
+.header .inner1  .list-icon ul li {
+    text-decoration: none;
+    color: azure;    
+    margin-right: 10px;
+}
+.header .inner1 .list-icon ul li a{
+    text-decoration: none;
+    color: azure;
+    font-weight: 600;
+    font-size: clamp(0.8rem, 2vh, 1.2rem);
+}
+.button{
+    text-decoration: none;
+    color: var(--cl3);
+    background-color: var(--cl2);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: clamp(0.8rem, 2vh, 1.2rem);
+    margin-left: 20px;
+}
