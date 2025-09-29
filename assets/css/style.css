@@ -97,10 +97,13 @@
 .header .inner2 a{
     margin-left: 0;
 }
+.section1 {
+    padding: 50px 0px;
+}
 .section1 .inner1{
     display: flex;
     justify-content: space-between;
-    padding: 50px 0;
+   
 }
 .section1 .inner1 .menu-head{
     display: flex;
@@ -140,6 +143,7 @@
     text-align: center;
     color: #000;
     font-size: clamp(1.2rem, 8vh, 2rem);
+    margin-top: 50px;
 }
 .section1 .inner2{
     text-align: center;
@@ -215,6 +219,7 @@
 .section1 .container .menu-insert{
     display: flex;
     justify-content: center;
+    
 }
 .section1 .container .menu-insert a{
     padding: 8px 40px;
@@ -222,7 +227,43 @@
 .section1 .container .menu-insert .button:hover{
     background-color: aquamarine;
 }
-
+.section2{
+    background-color: var(--cl3);
+}
+.section2 .inner {
+    display: flex;
+    align-items: center;
+    padding: 100px 0px;
+}
+.section2 .inner .cooking-pic{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+.section2 .inner .cooking-pic img{
+    display: inline-block;
+    width: 70%;
+    object-fit: cover;
+    text-align: right;
+}
+.section2 .inner .content-pic{
+    flex: 1;
+    margin-left: 5%;
+}
+.section2 .inner .content-pic h2{
+    font-size: clamp(1.5rem, 5vh, 3rem);
+}
+.section2 .inner .content-pic span{
+    display: inline-block;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: clamp(0.8rem, 2.3vh, 1.2rem);
+}
+.section2 .inner .content-pic a{
+    display: inline-block;
+    margin-left: 0;
+    padding: 8px 30px;
+}
 @media (max-width: 1200px) {
     .container{
         max-width: 940px;
@@ -279,5 +320,16 @@
         width: 100%;
         margin-bottom: 50px;
     }
-    
+    .section2 .inner{
+        flex-direction: column-reverse;
+    }
+    .section2 .inner .cooking-pic{
+        width: 100%;
+        object-fit: cover;
+        justify-content: center;
+    }
+    .section2 .inner .content-pic{
+        width: 100%;
+    }
+
 }
