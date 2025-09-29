@@ -6,6 +6,7 @@
     --cl1: #FFFFFF;
     --cl2: #E69C00;
     --cl3:#222831;
+    --cl4: #F1F2F3;
 }
 body{   
     font-family: var(--font-family-base);
@@ -15,6 +16,10 @@ body{
     color: var(--cl1);
     font-style: normal;
 }
+p, span{
+     line-height: 24px;
+}
+
 *{
     box-sizing: border-box;
 }
@@ -33,4 +38,10 @@ h1,h2,h3,h4,h5,h6{
 p{
     margin: 0;
     padding: 0;
+}
+a{
+    text-decoration: none;
+}
+img{
+    display: block;
 }
